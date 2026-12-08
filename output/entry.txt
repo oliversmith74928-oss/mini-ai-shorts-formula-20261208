@@ -1,0 +1,1 @@
+HOOK 0-2s: alarm 06:00, balance moved - 'My AI farmed while I slept.' CAPTIONS: word-by-word, bold white, yellow on $/numbers, center-low. BEATS: 02:00/03:30/05:00 one line each; then the one failure; end balance now + 'Tomorrow?' TOOLS: ChatGPT, ElevenLabs, CapCut, 9:16, 30fps.
